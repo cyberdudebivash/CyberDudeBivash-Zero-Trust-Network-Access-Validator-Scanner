@@ -1,0 +1,6 @@
+digraph {
+	rankdir=LR size=12
+	"admin@company.com" [fillcolor=lightblue shape=box style=filled]
+	"admin-portal" [fillcolor=lightyellow shape=ellipse style=filled]
+	"admin@company.com" -> "admin-portal"
+}

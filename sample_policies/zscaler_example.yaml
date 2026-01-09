@@ -1,0 +1,9 @@
+accessPolicies:
+  - name: "Critical Apps"
+    users: ["executives@company.com"]
+    apps: ["finance-app"]
+    mfa_required: true
+    device_trust_level: "compliant"
+  - name: "Open Access"
+    users: ["*"]
+    apps: ["*"]

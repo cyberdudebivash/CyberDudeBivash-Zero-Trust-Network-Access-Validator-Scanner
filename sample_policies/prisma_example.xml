@@ -1,0 +1,13 @@
+<policies>
+  <rule>
+    <ruleName>Secure Admin</ruleName>
+    <users>admin@company.com</users>
+    <applications>admin-portal</applications>
+    <deviceProfile>compliant</deviceProfile>
+  </rule>
+  <rule>
+    <ruleName>Public</ruleName>
+    <users>*</users>
+    <applications>*</applications>
+  </rule>
+</policies>

@@ -1,0 +1,15 @@
+{
+  "policies": [
+    {
+      "name": "Admin Access",
+      "include": {"email": ["admin@company.com"]},
+      "require": {"mfa": true},
+      "resources": ["admin.company.com"]
+    },
+    {
+      "name": "Guest Access",
+      "include": {"email": ["*"]},
+      "resources": ["*"]
+    }
+  ]
+}
